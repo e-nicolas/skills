@@ -11,7 +11,7 @@
     {
       "name": "agent-skills",
       "source": "./",
-      "description": "Pragmatic reasoning, research, planning, prompt rewriting, and safe web automation.",
+      "description": "Pragmatic reasoning, research, planning, RFC and PRD writing, prompt rewriting, and safe web automation.",
       "author": {
         "name": "Emmanouil Nicolas"
       },

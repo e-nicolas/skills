@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "agent-skills",
-  "description": "Focused agent skills for pragmatic reasoning, research, planning, prompt rewriting, and safe web automation.",
+  "description": "Focused agent skills for pragmatic reasoning, research, planning, RFC and PRD writing, prompt rewriting, and safe web automation.",
   "author": {
     "name": "Emmanouil Nicolas"
   },
