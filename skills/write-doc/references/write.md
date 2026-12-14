@@ -1,42 +1,28 @@
-# Write (Pink Elephant Technique)
+Restructure the thinking and wording using the pink elephant technique. Write the target version as if it were the first draft, not as a correction of the previous text. Avoid referring back to the prior wording, because mentioning a discarded idea can increase the chance that an LLM still considers it. Prefer direct, positive actions the agent should perform, and express the goal directly instead of centering the response on the content being discarded.
 
-
-Structure the thinking and wording using the pink elephant technique. Write the target version as if it were the first draft, not as a correction of the previous text. Avoid referring back to the prior wording, because mentioning a discarded idea can increase the chance that the reader still considers it. Prefer direct, positive statements of what will happen, and express the goal directly instead of centering the text on the content being discarded.
 
 ## Examples
 
 Bad:
 
 ```text
-Do not be late for the meeting.
+Don't use var in JavaScript.
 ```
 
 Good:
 
 ```text
-Arrive five minutes before the start.
+Use const for values that stay fixed and let for values that change.
 ```
 
 Bad:
 
 ```text
-Do not leave a number without a source.
+Do not mention the old cancellation flow.
 ```
 
 Good:
 
 ```text
-Cite the source beside each number.
-```
-
-Bad:
-
-```text
-We will not touch the mobile app.
-```
-
-Good:
-
-```text
-Scope: the admin web panel. The mobile app stays on its current version.
+Describe the current cancellation flow using only the steps available in the new experience.
 ```

@@ -55,6 +55,6 @@ The template is the guide of the session: the text inside each section says what
 
 1. Follow `references/interview-me.md`, but **the chosen intensity overrides Grilling on what to ask, what to verify and when to stop**. Before the first round, mark as settled what the input already decides, including existing documents.
 2. **Save the draft throughout the interview. Grilling's confirmation requirement applies only to finalization.** Use the document type's template, recording each decision at the user-provided path or `<type>-<slug>.md` in the working directory.
-3. Draft and update the document following `references/write.md`.
+3. Draft and update the document following `references/write.md`. Preserve decisions, constraints, exclusions and uncertainty.
 
 The document is done when the user confirms the shared understanding, every core section is filled and each conditional section is either filled or removed.
