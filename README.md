@@ -11,6 +11,7 @@ Agent skills by [Emmanouil Nicolas](https://github.com/e-nicolas), used in my da
 - [`research`](./skills/research/SKILL.md) - researches a topic across different sources. I use it to explore subjects in depth and compare what the sources say.
 - [`task-breakdown`](./skills/task-breakdown/SKILL.md) - breaks large, complex things into a clear sequence of practical tasks. I use it to turn broad ideas, plans, or initiatives into focused work I can execute step by step.
 - [`web-agent`](./skills/web-agent/SKILL.md) - helps an agent navigate browser sessions well, with guardrails for authenticated flows, logged-in sessions, and safe browser automation.
+- [`write-doc`](./skills/write-doc/SKILL.md) - helps draft, improve, and review RFCs and PRDs. I use it to turn rough notes into a document reviewers can act on. It defaults to Brazilian Portuguese (pt-BR) unless you request another language.
 
 ## Install in Claude
 
